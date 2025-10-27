@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+    <div class="box" id="box"></div>
+
+    <script>
+        const box = document.getElementById('box');
+
+        let topPos = 50;
+        let leftPos = 50;
+        const move = 20;
+
+        document.addEventListener('keydown', (event) => {
+            const boxWidth = box.offsetWidth;
+            const boxHeight = box.offsetHeight;
+
+            if (event.key == "ArrowDown") {
+                topPos += move;
+            } else if (event.key == "ArrowUp") {
+                topPos -= move;
+            } else if (event.key == "ArrowLeft") {
+                leftPos -= move;
+            } else if (event.key == "ArrowRight") {
+                leftPos += move;
+            }
+
+            box.style.top = topPos + 'px';
+            box.style.left = leftPos + 'px';
+        });
+    </script>
+</body>
+
+</html>

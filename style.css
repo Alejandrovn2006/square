@@ -1,0 +1,18 @@
+   .body {
+   margin: 0;
+   overflow: hidden;
+  }
+
+.box {
+ width: 60px;
+ height: 60px;
+ background-color: #3333ff;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ color: white;
+ font-weight: bold;
+ position: absolute;
+ top: 50px;
+ left: 50px;
+        }
